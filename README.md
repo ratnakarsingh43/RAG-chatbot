@@ -1,4 +1,4 @@
-# RAG-Based Revision Chatbot for AKTU Students
+# RAG-Based Revision Chatbot
 
 ## The Problem
 
